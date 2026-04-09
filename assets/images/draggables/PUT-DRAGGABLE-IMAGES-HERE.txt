@@ -1,0 +1,9 @@
+Add your image files here.
+
+Example filenames:
+- cone.png
+- clipboard.png
+- helmet.png
+- box.png
+
+After adding files, open js/ui/toolbar.js and update the DRAGGABLE_ASSETS list to match the filenames you actually use.
